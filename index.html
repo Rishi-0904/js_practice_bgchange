@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Background Color Changer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- top navigation -->
+    <div class="top-nav" role="navigation" aria-label="Main">
+      <button class="nav-btn" type="button" onclick="window.location.href='https://www.youtube.com/'">Home</button>
+      <button class="nav-btn" type="button" onclick="window.location.href='https://www.youtube.com/watch?v=efrW5-IYoCU&list=PLu71SKxNbfoBuX3f4EOACle2y-tRC5Q37&index=39'">Youtube channel</button>
+    </div>
+
+    <!-- hero / demo area -->
+    <div class="hero" id="hero">
+      <h1 class="title">Start should change the Background color every second</h1>
+
+      <div class="controls" aria-hidden="false">
+        <button id="startBtn" class="control-btn">Start</button>
+        <button id="stopBtn" class="control-btn">Stop</button>
+      </div>
+
+      <p class="note">Click <strong>Start</strong> to begin cycling background colors; click <strong>Stop</strong> to pause.</p>
+    </div>
+  </div>
+</body>
+<script src="script.js">
+</script>
+</html>

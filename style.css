@@ -1,0 +1,92 @@
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html,body { height: 100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+    /* --- Page layout --- */
+    body {
+      background: #1f1f1f; /* initial dark background like screenshot */
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: min(1100px, 95%);
+    }
+
+    /* --- Top nav with two pill buttons --- */
+    .top-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .nav-btn {
+      background: #e6e6e6;
+      color: #111;
+      border: 1px solid rgba(0,0,0,0.25);
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset;
+    }
+
+    .nav-btn:active { transform: translateY(1px); }
+
+    /* --- Main card / hero area --- */
+    .hero {
+      background: rgba(0,0,0,0.35);
+      border-radius: 8px;
+      padding: 28px;
+      min-height: 180px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #fff;
+      text-shadow: 0 1px 0 rgba(0,0,0,0.6);
+      max-width: 980px;
+    }
+
+    /* small control buttons row */
+    .controls {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-top: 6px;
+    }
+
+    .control-btn {
+      background: #fff;
+      color: #111;
+      border: 1px solid rgba(0,0,0,0.15);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset;
+    }
+
+    .control-btn:active { transform: translateY(1px); }
+
+    /* small caption / helper text style (if needed) */
+    .note {
+      color: #cfcfcf;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    /* responsive tweaks */
+    @media (max-width:640px){
+      .title { font-size: 20px; }
+      .nav-btn { padding: 7px 12px; }
+    }
